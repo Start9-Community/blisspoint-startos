@@ -1,7 +1,7 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.6.5:0',
+  version: '0.6.5:12',
   releaseNotes: {
     en_US:
       'BraiinsOS miners (e.g. Antminer S9) now work out of the box: the app detects firmware that hides stats behind a login, asks once for the root password, and stores it encrypted on the server. Miners without power control now show the slider display-only. The password prompt no longer reopens endlessly — a state-persistence bug is fixed — and logs are quiet. Full notes: https://github.com/heatpunk/blisspoint/releases/tag/v0.6.5',
